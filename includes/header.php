@@ -28,7 +28,7 @@
     <style type="text/tailwindcss">
         @layer base {
             html { font-family: theme(fontFamily.sans); }
-            body { @apply bg-gradient-to-b from-slate-100 via-slate-100 to-slate-200/60 text-slate-800 antialiased; }
+            body { @apply min-h-screen flex flex-col bg-gradient-to-b from-slate-100 via-slate-100 to-slate-200/60 text-slate-800 antialiased; }
             a { @apply underline-offset-4; }
         }
         @layer components {
@@ -84,4 +84,4 @@
             </div>
         </div>
     </nav>
-    <main class="container-app py-10">
+    <main class="container-app flex-1 py-10">
